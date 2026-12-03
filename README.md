@@ -1,6 +1,12 @@
 # WP MultiGEO & Satellite Engine
 
+![CI](https://github.com/Lelyaler/wp-multigeo-engine/actions/workflows/ci.yml/badge.svg)
+![PHP](https://img.shields.io/badge/PHP-7.4%2B%20%7C%208.2%20%7C%208.3-777BB4)
+![WordPress](https://img.shields.io/badge/WordPress-5.6%2B-21759B)
+
 Профессиональный модуль WordPress для мультирегионального SEO, клонирования посадочных страниц и дифференцированного управления мета-тегами Canonical и Hreflang для сеток сайтов-сателлитов (PBN) в высококонкурентных нишах (iGaming, медиа, affiliate-маркетинг).
+
+> **[▶ Запустить Live Demo в WordPress Playground](https://playground.wordpress.net/#eyIkc2NoZW1hIjoiaHR0cHM6Ly9wbGF5Z3JvdW5kLndvcmRwcmVzcy5uZXQvYmx1ZXByaW50LXNjaGVtYS5qc29uIiwicHJlZmVycmVkVmVyc2lvbnMiOnsicGhwIjoiOC4zIiwid3AiOiJsYXRlc3QifSwibG9naW4iOnRydWUsImxhbmRpbmdQYWdlIjoiL3dwLWFkbWluL29wdGlvbnMtZ2VuZXJhbC5waHA/cGFnZT13cC1tdWx0aWdlby1lbmdpbmUiLCJzdGVwcyI6W3sic3RlcCI6Imluc3RhbGxQbHVnaW4iLCJwbHVnaW5EYXRhIjp7InJlc291cmNlIjoiZ2l0OmRpcmVjdG9yeSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9MZWx5YWxlci93cC1tdWx0aWdlby1lbmdpbmUiLCJyZWYiOiJtYWluIn0sIm9wdGlvbnMiOnsiYWN0aXZhdGUiOnRydWUsInRhcmdldEZvbGRlck5hbWUiOiJ3cC1tdWx0aWdlby1lbmdpbmUifX1dfQ==)** — открывает админку плагина прямо в браузере без установки.
 
 ## Проблема, которую решает плагин
 
@@ -48,3 +54,11 @@ curl -X GET "https://example.com/wp-json/multigeo/v1/status" \
 1. Скопируйте папку `wp-multigeo-engine` в директорию `/wp-content/plugins/`.
 2. Активируйте плагин через меню **Плагины** в панели администратора WordPress.
 3. Перейдите в **Настройки -> MultiGEO Engine** для задания целевого слага и ГЕО-кода.
+
+## Тестирование (Composer & PHPUnit)
+
+```bash
+composer install
+composer lint
+composer test
+```

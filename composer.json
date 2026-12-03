@@ -1,0 +1,21 @@
+{
+    "name": "lelyaler/wp-multigeo-engine",
+    "description": "WordPress plugin for multi-regional SEO, landing page replication, differentiated Canonical/Hreflang tags, and secure REST API.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.0"
+    },
+    "autoload": {
+        "classmap": [
+            "includes/"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit",
+        "lint": "find . -maxdepth 3 -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l"
+    }
+}
