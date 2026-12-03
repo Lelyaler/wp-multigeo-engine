@@ -6,7 +6,7 @@
 
 Профессиональный модуль WordPress для мультирегионального SEO, клонирования посадочных страниц и дифференцированного управления мета-тегами Canonical и Hreflang для сеток сайтов-сателлитов (PBN) в высококонкурентных нишах (iGaming, медиа, affiliate-маркетинг).
 
-> **[▶ Запустить Live Demo в WordPress Playground](https://playground.wordpress.net/#eyIkc2NoZW1hIjoiaHR0cHM6Ly9wbGF5Z3JvdW5kLndvcmRwcmVzcy5uZXQvYmx1ZXByaW50LXNjaGVtYS5qc29uIiwicHJlZmVycmVkVmVyc2lvbnMiOnsicGhwIjoiOC4zIiwid3AiOiJsYXRlc3QifSwibG9naW4iOnRydWUsImxhbmRpbmdQYWdlIjoiL3dwLWFkbWluL29wdGlvbnMtZ2VuZXJhbC5waHA/cGFnZT13cC1tdWx0aWdlby1lbmdpbmUiLCJzdGVwcyI6W3sic3RlcCI6Imluc3RhbGxQbHVnaW4iLCJwbHVnaW5EYXRhIjp7InJlc291cmNlIjoiZ2l0OmRpcmVjdG9yeSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9MZWx5YWxlci93cC1tdWx0aWdlby1lbmdpbmUiLCJyZWYiOiJtYWluIn0sIm9wdGlvbnMiOnsiYWN0aXZhdGUiOnRydWUsInRhcmdldEZvbGRlck5hbWUiOiJ3cC1tdWx0aWdlby1lbmdpbmUifX1dfQ==)** — открывает админку плагина прямо в браузере без установки.
+> **[Запустить Live Demo в WordPress Playground](https://playground.wordpress.net/#eyIkc2NoZW1hIjoiaHR0cHM6Ly9wbGF5Z3JvdW5kLndvcmRwcmVzcy5uZXQvYmx1ZXByaW50LXNjaGVtYS5qc29uIiwicHJlZmVycmVkVmVyc2lvbnMiOnsicGhwIjoiOC4zIiwid3AiOiJsYXRlc3QifSwibG9naW4iOnRydWUsImxhbmRpbmdQYWdlIjoiL3dwLWFkbWluL29wdGlvbnMtZ2VuZXJhbC5waHA/cGFnZT13cC1tdWx0aWdlby1lbmdpbmUiLCJzdGVwcyI6W3sic3RlcCI6Imluc3RhbGxQbHVnaW4iLCJwbHVnaW5EYXRhIjp7InJlc291cmNlIjoiZ2l0OmRpcmVjdG9yeSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9MZWx5YWxlci93cC1tdWx0aWdlby1lbmdpbmUiLCJyZWYiOiJtYWluIn0sIm9wdGlvbnMiOnsiYWN0aXZhdGUiOnRydWUsInRhcmdldEZvbGRlck5hbWUiOiJ3cC1tdWx0aWdlby1lbmdpbmUifX1dfQ==)** - открывает админку плагина прямо в браузере без установки.
 
 ## Проблема, которую решает плагин
 
@@ -19,11 +19,11 @@
 ## Архитектура и возможности
 
 - **Модульная ООП-структура**:
-  - `MultiGeo_Bot_Detector` — точная идентификация поисковых краулеров (Googlebot, YandexBot, Bingbot) по User-Agent.
-  - `MultiGeo_Page_Replicator` — безопасное автоматическое клонирование главной страницы с переносом метаданных, структуры ACF Pro и шаблонов.
-  - `MultiGeo_Seo_Manager` — динамическая генерация `canonical` (дифференцированно для Googlebot и YandexBot), тегов `hreflang` (ISO-стандарт) и атрибута `lang` в теге `<html>`.
-  - `MultiGeo_Rest_Api` — защищённые эндпоинты для внешней автоматизации с авторизацией по токену `X-API-Key`.
-  - `MultiGeo_Admin` — панель управления в светлых тонах WordPress Core Admin UI.
+  - `MultiGeo_Bot_Detector` - точная идентификация поисковых краулеров (Googlebot, YandexBot, Bingbot) по User-Agent.
+  - `MultiGeo_Page_Replicator` - безопасное автоматическое клонирование главной страницы с переносом метаданных, структуры ACF Pro и шаблонов.
+  - `MultiGeo_Seo_Manager` - динамическая генерация `canonical` (дифференцированно для Googlebot и YandexBot), тегов `hreflang` (ISO-стандарт) и атрибута `lang` в теге `<html>`.
+  - `MultiGeo_Rest_Api` - защищённые эндпоинты для внешней автоматизации с авторизацией по токену `X-API-Key`.
+  - `MultiGeo_Admin` - панель управления в светлых тонах WordPress Core Admin UI.
 - **Нейтрализация конфликтов**:
   - Автоматическое подавление дублирующих тегов canonical от Yoast SEO, RankMath и All in One SEO на целевых страницах.
 - **Безопасность**:
